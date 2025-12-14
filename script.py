@@ -1,14 +1,5 @@
 import os
 import sys
-targetdir=r"brain"
-targetdirreal=r"/Users/avikumar/Desktop/avi's brain"
-#for root,dirs,files in os.walk(targetdir):
-#    for fname in files:
-#        print(f"fname is {fname}")
-#    for d in dirs:
-#        print(f"dir name is {d}")
- 
-testdir=r"brain/coding stuff"
 
 def create_index(folderpath):
     print(f"creating index for {folderpath}")
@@ -36,21 +27,7 @@ def create_index(folderpath):
     print(f"items added to index: ")
     for i in cont:
         print(f"\t\t\t{i}")
-    print("\n")
-        #for root,dirs,files in os.walk(folderpath):
-        #    for fname in files:
-        #        if fname != indexname:
-        #            linetoadd="[[" + fname + "]]"
-        #            f.write(linetoadd)
-        #            f.write("\n")
-        #    for d in dirs:
-                #here i will first do recursive call
-               # fullpath=os.path.join(folderpath,d)
-               # create_index(fullpath)
-        #        linetoadd="[[" + d + "]]"
-        #        f.write(linetoadd)
-        #        f.write("\n")
-        #f.write("my new file")     
+   
 
 
 def main(root_path):
